@@ -15,5 +15,5 @@ CSE undergraduate at **Manarat International University**, currently in my first
 Python · C · C++ · Git · HTML/CSS
 
 ## Reach me
-- LinkedIn: 
-- Email: mashrafibm360@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/mashrafibm360/)
+- [Email](mailto:mashrafibm360@gmail.com)
