@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm **Mashrafi** 👋
 
-<!--
-**Mash360/Mash360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE undergraduate at **Manarat International University**, currently in my first semester.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Learning Python and C++
+- Building small projects to practice
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm learning
+- Programming fundamentals
+- Git and GitHub
+- Data structures and algorithms (soon)
+
+## Tech I'm using
+Python · C · C++ · Git · HTML/CSS
+
+## Reach me
+- LinkedIn: 
+- Email: mashrafibm360@gmail.com
