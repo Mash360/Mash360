@@ -12,7 +12,7 @@ CSE undergraduate at **Manarat International University**, currently in my first
 - Data structures and algorithms (soon)
 
 ## Tech I'm using
-Python · C · C++ · Git · HTML/CSS
+Python · C · C++ · Git · HTML
 
 ## Reach me
 - [LinkedIn](https://www.linkedin.com/in/mashrafibm360/)
